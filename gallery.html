@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROMAG</title>
+
+      <!--LINK-->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!--TIPOGRAPHY-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+     <!-- NAV BAR -->
+<nav>
+  <div class="logo"><a href="index.html"><img src="assets/img/promag-logo.webp" alt="logo"></a></div>
+  <div class="hamburger" id="hamburger">☰</div>
+
+
+  <ul class="menu" id="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="index.html">Servicios</a></li>
+    <li><a href="index.html">Nosotros</a></li>
+    <li><a href="index.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<section class="Gallery">
+  <h1>GALERIA</h1>
+  <h2>Maquinados</h2>
+
+  <div class="gallery">
+    
+    <img src="assets/img/maquinados/Maquinados01.jpg" alt="maquinado01" class="gallery-item" onclick="openModal('maq-modal1')">
+    <img src="assets/img/maquinados/Maquinados02.jpg" alt="maquinado02" class="gallery-item" onclick="openModal('maq-modal2')">
+    <img src="assets/img/maquinados/Maquinados03.webp" alt="maquinado03" class="gallery-item" onclick="openModal('maq-modal3')">
+    <img src="assets/img/maquinados/Maquinados04.jpg" alt="maquinado04" class="gallery-item" onclick="openModal('maq-modal4')">
+    <img src="assets/img/maquinados/Maquinados05.jpg" alt="maquinado05" class="gallery-item" onclick="openModal('maq-modal5')">
+    <img src="assets/img/maquinados/Maquinados06.jpg" alt="maquinado06" class="gallery-item" onclick="openModal('maq-modal6')">
+    <img src="assets/img/maquinados/Maquinados07.jpg" alt="maquinado07" class="gallery-item" onclick="openModal('maq-modal7')">
+    <img src="assets/img/maquinados/Maquinados08.jpg" alt="maquinado08" class="gallery-item" onclick="openModal('maq-modal8')">
+    <img src="assets/img/maquinados/Maquinados09.jpeg" alt="maquinado09" class="gallery-item" onclick="openModal('maq-modal9')">
+  </div>
+
+  <div id="maq-modal1" class="modal"><span class="close" onclick="closeModal('maq-modal1')">&times;</span><img src="assets/img/maquinados/Maquinados01.jpg" class="modal-content"></div>
+  <div id="maq-modal2" class="modal"><span class="close" onclick="closeModal('maq-modal2')">&times;</span><img src="assets/img/maquinados/Maquinados02.jpg" class="modal-content"></div>
+  <div id="maq-modal3" class="modal"><span class="close" onclick="closeModal('maq-modal3')">&times;</span><img src="assets/img/maquinados/Maquinados03.jpg" class="modal-content"></div>
+  <div id="maq-modal4" class="modal"><span class="close" onclick="closeModal('maq-modal4')">&times;</span><img src="assets/img/maquinados/Maquinados04.jpg" class="modal-content"></div>
+  <div id="maq-modal5" class="modal"><span class="close" onclick="closeModal('maq-modal5')">&times;</span><img src="assets/img/maquinados/Maquinados05.jpg" class="modal-content"></div>
+  <div id="maq-modal6" class="modal"><span class="close" onclick="closeModal('maq-modal6')">&times;</span><img src="assets/img/maquinados/Maquinados06.jpg" class="modal-content"></div>
+  <div id="maq-modal7" class="modal"><span class="close" onclick="closeModal('maq-modal7')">&times;</span><img src="assets/img/maquinados/Maquinados07.jpg" class="modal-content"></div>
+  <div id="maq-modal8" class="modal"><span class="close" onclick="closeModal('maq-modal8')">&times;</span><img src="assets/img/maquinados/Maquinados08.jpg" class="modal-content"></div>
+  <div id="maq-modal9" class="modal"><span class="close" onclick="closeModal('maq-modal9')">&times;</span><img src="assets/img/maquinados/Maquinados09.jpeg" class="modal-content"></div>
+
+  <h2>Soldadura</h2>
+
+  <div class="gallery">
+    <img src="assets/img/soldadura/Soldadura01.jpg" alt="soldadura01" class="gallery-item" onclick="openModal('sol-modal1', 'Soldadura 01')">
+    <img src="assets/img/soldadura/Soldadura02.jpg" alt="soldadura02" class="gallery-item" onclick="openModal('sol-modal2', 'Soldadura 02')">
+    <img src="assets/img/soldadura/Soldadura03.jpg" alt="soldadura03" class="gallery-item" onclick="openModal('sol-modal3', 'Soldadura 03')">
+    <img src="assets/img/soldadura/Soldadura04.webp" alt="soldadura04" class="gallery-item" onclick="openModal('sol-modal4', 'Soldadura 04')">
+  </div>
+
+  <div id="sol-modal1" class="modal"><span class="close" onclick="closeModal('sol-modal1')">&times;</span><img src="assets/img/soldadura/Soldadura01.jpg" class="modal-content"></div>
+  <div id="sol-modal2" class="modal"><span class="close" onclick="closeModal('sol-modal2')">&times;</span><img src="assets/img/soldadura/Soldadura02.jpg" class="modal-content"></div>
+  <div id="sol-modal3" class="modal"><span class="close" onclick="closeModal('sol-modal3')">&times;</span><img src="assets/img/soldadura/Soldadura03.jpg" class="modal-content"></div>
+  <div id="sol-modal4" class="modal"><span class="close" onclick="closeModal('sol-modal4')">&times;</span><img src="assets/img/soldadura/Soldadura04.jpg" class="modal-content"></div>
+
+  <h2>Estaciones de trabajo</h2>
+
+  <div class="gallery">
+    <img src="assets/img/estaciones-de-trabajo/estaciondetrabajo01.jpg" alt="estacion01" class="gallery-item" onclick="openModal('est-modal1', 'Estación de trabajo 01')">
+    <img src="assets/img/estaciones-de-trabajo/estaciondetrabajo02.jpg" alt="estacion02" class="gallery-item" onclick="openModal('est-modal2', 'Estación de trabajo 02')">
+    <img src="assets/img/estaciones-de-trabajo/estaciondetrabajo03.jpg" alt="estacion03" class="gallery-item" onclick="openModal('est-modal3', 'Estación de trabajo 03')">
+  </div>
+
+  <div id="est-modal1" class="modal"><span class="close" onclick="closeModal('est-modal1')">&times;</span><img src="assets/img/estaciones-de-trabajo/estaciondetrabajo01.jpg" class="modal-content"><div class="caption"></div></div>
+  <div id="est-modal2" class="modal"><span class="close" onclick="closeModal('est-modal2')">&times;</span><img src="assets/img/estaciones-de-trabajo/estaciondetrabajo02.jpg" class="modal-content"><div class="caption"></div></div>
+  <div id="est-modal3" class="modal"><span class="close" onclick="closeModal('est-modal3')">&times;</span><img src="assets/img/estaciones-de-trabajo/estaciondetrabajo03.jpg" class="modal-content"><div class="caption"></div></div>
+</section>
+
+      <footer>
+    <div class="cont-footer">
+         <div class="footer-img">
+        <img src="assets/img/promag-logo.webp" alt="logo">
+    </div>
+    
+    <div>
+        <h4>Dirección</h4>
+        <p>Buenos Aires No.7</p>
+        <p>Col. Santa María Magdalena</p>
+        <p>C.P. 76200</p>
+        <p>Querétaro, Qro. México</p>
+    </div>
+
+    <div>
+        <h4>Teléfono</h4>
+        <p>442 897 8989</p>
+    </div>
+
+     <div>
+        <h4>Correo electronico</h4>
+        <p>promag_g@yahoo.com.mx</p>
+    </div>
+    </div>
+     <p class="copyright"> ©2026 PROMAG | Diseño y desarrollo por Viviana González</p>
+</footer>
+
+
+<script src="assets/js/javascript.js"></script>
+</body>
+</html>
